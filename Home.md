@@ -1,20 +1,19 @@
-Back
+
 Matrix derivatives
 Quiz, 3 questions
-Question 11
-point
-1. Question 1
+
+1. Question 
 Choose the correct statements about MLP implementation:
 
 
 A forward pass of a dense layer can be done with matrix product
 B You can write both passes of a dense layer with NumPy and make it quick even in Python
-
-2. Question 2
+===========================================================================================
+2. Question 
 How many dimensions will a derivative of a 3-d tensor by a 4-d tensor have?
 
 7
-
+===========================================================================================
 Question 3
 
 3. Question 3
