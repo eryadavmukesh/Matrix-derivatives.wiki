@@ -7,6 +7,7 @@ Choose the correct statements about MLP implementation:
 
 
 A forward pass of a dense layer can be done with matrix product
+
 B You can write both passes of a dense layer with NumPy and make it quick even in Python
 ===========================================================================================
 2. Question 
@@ -17,6 +18,7 @@ How many dimensions will a derivative of a 3-d tensor by a 4-d tensor have?
 Question 3
 
 3. Question 3
+
 Let's play around with matrix derivatives!
 
 A trace Tr(X)Tr(X) of a matrix XX is a sum of its diagonal elements.
